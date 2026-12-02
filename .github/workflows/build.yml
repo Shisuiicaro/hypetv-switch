@@ -1,0 +1,28 @@
+name: Build HypeTV
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  switch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          submodules: recursive
+
+      - name: Build NRO
+        run: docker run --platform linux/amd64 --rm -v "$PWD:/data" devkitpro/devkita64:latest bash /data/scripts/build_switch.sh
+
+      - name: Upload NRO
+        uses: actions/upload-artifact@v4
+        with:
+          name: hypetv-switch
+          path: cmake-build-switch/iptv-player.nro
+          if-no-files-found: error
