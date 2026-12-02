@@ -197,7 +197,8 @@ void HypeTvSetupActivity::activateList(const std::string& key, const std::string
             config.save();
 
             setStatus("Lista pronta. Abrindo a HypeTV...");
-            brls::Application::clear();
+            // The setup screen stays below the main screen; MainActivity owns the
+            // back button from here, so the user never returns to this screen.
             Intent::openMain();
         });
     }).detach();
