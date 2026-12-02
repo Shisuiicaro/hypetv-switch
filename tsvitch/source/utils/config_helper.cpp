@@ -724,7 +724,7 @@ std::string ProgramConfig::getHomePath() {
 std::string ProgramConfig::getConfigDir() {
 #ifdef __SWITCH__
     // Everything of the app sits next to its .nro
-    return "/switch/iptv-player";
+    return "/switch/hypetv";
 #elif defined(PS4)
     return "/data/iptv-player";
 #elif defined(__PSV__)

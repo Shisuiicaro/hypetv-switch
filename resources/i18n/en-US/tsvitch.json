@@ -1,7 +1,7 @@
 {
-  "title": "IPTV Player",
-  "github": "https://github.com/murat303/iptv-player",
-  "github_release": "https://github.com/murat303/iptv-player/releases/latest",
+  "title": "HypeTV",
+  "github": "https://hypetvbr.com/",
+  "github_release": "https://hypetvbr.com/",
   "setting": {
     "quit_hint": "You are about to exit the application. Settings will take effect after the next launch",
     "app": {
@@ -150,12 +150,12 @@
       "tab": "About",
       "brief_header": "Introduction",
       "repository": "Repository",
-      "brief": "IPTV player for Nintendo Switch: live TV, movies and series (Xtream Codes and M3U8 playlists).",
+      "brief": "HypeTV on your Switch: live TV, movies and series.",
       "repo_header": "Repository",
       "author_header": "Author's note",
-      "author": "How nice it is to watch TV in the bathroom",
+      "author": "Unofficial homebrew, made for personal use.",
       "contrib_header": "Contributing & Sponsorship",
-      "contrib_text": "IPTV Player is open source (GPL-3.0). Bug reports and suggestions are welcome on GitHub: github.com/murat303/iptv-player",
+      "contrib_text": "This app is free software (GPL-3.0). Based on IPTV Player by muratgokce and TsVitch by giovannimirulla.",
       "contributors_header": "Contributors",
       "sponsors_header": "Sponsors",
       "sponsor_qr": "Become a Sponsor",
@@ -163,7 +163,7 @@
       "credits_header": "Based on",
       "credits": "TsVitch by giovannimirulla, Xtream movies/series support by ratk, wiliwili by xfangfang and the borealis UI library.",
       "license_header": "License",
-      "license": "GPL-3.0: free software, provided without any warranty. Source code: github.com/murat303/iptv-player",
+      "license": "GPL-3.0: free software, provided without any warranty. Base player: github.com/murat303/iptv-player",
       "data_header": "Data",
       "data": "Movie and series data of the Discover tab: TMDB (themoviedb.org), award winners: Wikidata. This product uses the TMDB API but is not endorsed or certified by TMDB."
     },

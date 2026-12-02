@@ -41,6 +41,9 @@ public:
 
     static void openHint();
 
+    // HypeTV first start: developer code -> test list selection
+    static void openHypeTvSetup();
+
     static void openMain();
 
     static void openGallery(const std::vector<std::string>& data);

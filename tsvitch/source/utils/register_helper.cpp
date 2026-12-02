@@ -90,8 +90,17 @@ void Register::initCustomTheme() {
     brls::Theme::getLightTheme().addColor("font/yellow_1", nvgRGB(217, 118, 7));
     brls::Theme::getDarkTheme().addColor("font/yellow_1", nvgRGB(217, 118, 7));
 
-    brls::Theme::getLightTheme().addColor("color/tsvitch", nvgRGB(255, 145, 0));
-    brls::Theme::getDarkTheme().addColor("color/tsvitch", nvgRGB(255, 145, 0));
+    brls::Theme::getLightTheme().addColor("color/tsvitch", nvgRGB(224, 69, 115));
+    brls::Theme::getDarkTheme().addColor("color/tsvitch", nvgRGB(255, 92, 138));
+
+    // HypeTV coral, used by primary buttons, focus highlights and active tabs.
+    brls::Theme::getDarkTheme().addColor("brls/accent", nvgRGB(255, 92, 138));
+    brls::Theme::getDarkTheme().addColor("brls/button/primary_enabled_background", nvgRGB(255, 92, 138));
+    brls::Theme::getDarkTheme().addColor("brls/button/highlight_enabled_text", nvgRGB(255, 92, 138));
+    brls::Theme::getDarkTheme().addColor("brls/list/listItem_value_color", nvgRGB(255, 92, 138));
+    brls::Theme::getDarkTheme().addColor("brls/slider/line_filled", nvgRGB(255, 92, 138));
+    brls::Theme::getDarkTheme().addColor("brls/background", nvgRGB(10, 10, 15));
+    brls::Theme::getDarkTheme().addColor("brls/text", nvgRGB(237, 237, 240));
 
     brls::Theme::getLightTheme().addColor("color/link", nvgRGB(102, 147, 182));
     brls::Theme::getDarkTheme().addColor("color/link", nvgRGB(102, 147, 182));

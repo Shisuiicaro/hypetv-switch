@@ -1,7 +1,7 @@
 #!/bin/bash
-# Builds iptv-player.nro in the devkitPro container, from the repository root:
+# Builds hypetv.nro in the devkitPro container, from the repository root:
 #   docker run --rm -v "$PWD:/data" devkitpro/devkita64 bash /data/scripts/build_switch.sh
-# The result is cmake-build-switch/iptv-player.nro
+# The result is cmake-build-switch/hypetv.nro
 set -e
 BUILD_DIR=cmake-build-switch
 
@@ -30,5 +30,5 @@ cmake -B ${BUILD_DIR} \
     -DBUILTIN_NSP=OFF \
     -DBRLS_UNITY_BUILD=OFF \
     -DTMDB_API_KEY="${TMDB_API_KEY:-}"
-make -C ${BUILD_DIR} iptv-player.nro -j"$(nproc)"
-echo "Built ${BUILD_DIR}/iptv-player.nro"
+make -C ${BUILD_DIR} hypetv.nro -j"$(nproc)"
+echo "Built ${BUILD_DIR}/hypetv.nro"

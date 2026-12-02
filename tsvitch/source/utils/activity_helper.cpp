@@ -11,6 +11,7 @@
 
 #include "activity/main_activity.hpp"
 #include "activity/hint_activity.hpp"
+#include "activity/hypetv_setup_activity.hpp"
 #include "activity/xtream_detail_activity.hpp"
 
 #include "utils/activity_helper.hpp"
@@ -101,6 +102,12 @@ void Intent::openSettings(std::function<void()> onClose) {
 }
 
 void Intent::openHint() { brls::Application::pushActivity(new HintActivity()); }
+
+void Intent::openHypeTvSetup() {
+    auto activity = new HypeTvSetupActivity();
+    brls::Application::pushActivity(activity);
+    registerFullscreen(activity);
+}
 
 void Intent::openMain() {
     auto activity = new MainActivity();

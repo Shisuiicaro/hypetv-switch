@@ -1,7 +1,7 @@
 {
-  "title": "IPTV Player",
-  "github": "https://github.com/murat303/iptv-player",
-  "github_release": "https://github.com/murat303/iptv-player/releases/latest",
+  "title": "HypeTV",
+  "github": "https://hypetvbr.com/",
+  "github_release": "https://hypetvbr.com/",
   "setting": {
     "quit_hint": "Uygulamadan çıkılacak. Ayarlar bir sonraki açılışta geçerli olur",
     "app": {
